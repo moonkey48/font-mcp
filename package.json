@@ -1,0 +1,33 @@
+{
+  "name": "fonts-mcp",
+  "description": "Korean & English Font Catalog MCP Server for Claude Code",
+  "version": "0.1.0",
+  "module": "dist/server.js",
+  "main": "dist/server.js",
+  "type": "module",
+  "bin": {
+    "fonts-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node dist/server.js",
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "dev": "bun run build:watch",
+    "test": "bun test",
+    "prepublishOnly": "bun run build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "bun-types": "^1.2.5",
+    "tsup": "^8.4.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.13.1",
+    "zod": "^4.3.6"
+  }
+}

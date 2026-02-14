@@ -1,0 +1,442 @@
+[
+  {
+    "id": "pretendard",
+    "name": { "ko": "프리텐다드", "en": "Pretendard" },
+    "fontFamily": "Pretendard",
+    "category": "sans-serif",
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/orioncactus/pretendard/releases/download/v1.3.9/Pretendard-1.3.9.zip",
+      "source": "github",
+      "format": ["woff2", "woff"]
+    },
+    "useCases": ["heading", "body", "ui"],
+    "projectTypes": ["landing-page", "dashboard", "blog", "e-commerce", "portfolio"],
+    "description": {
+      "ko": "가장 인기 있는 한국어 산세리프 폰트. Inter를 기반으로 한국어를 지원하며, 웹/앱 UI에 최적화되어 있습니다.",
+      "en": "The most popular Korean sans-serif font. Based on Inter with Korean support, optimized for web/app UI."
+    },
+    "tags": ["variable", "web-optimized", "popular", "modern"],
+    "pairsWith": ["noto-serif-kr", "playfair-display"]
+  },
+  {
+    "id": "noto-sans-kr",
+    "name": { "ko": "노토 산스 KR", "en": "Noto Sans KR" },
+    "fontFamily": "Noto Sans KR",
+    "category": "sans-serif",
+    "weights": [100, 300, 400, 500, 700, 900],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Noto+Sans+KR",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["heading", "body", "ui"],
+    "projectTypes": ["landing-page", "dashboard", "blog", "e-commerce"],
+    "description": {
+      "ko": "Google의 표준 한국어 산세리프 폰트. 다국어 지원이 뛰어나며 범용적으로 사용됩니다.",
+      "en": "Google's standard Korean sans-serif font. Excellent multilingual support and widely used."
+    },
+    "tags": ["google", "standard", "multilingual", "web-optimized"],
+    "pairsWith": ["noto-serif-kr", "playfair-display"]
+  },
+  {
+    "id": "noto-serif-kr",
+    "name": { "ko": "노토 세리프 KR", "en": "Noto Serif KR" },
+    "fontFamily": "Noto Serif KR",
+    "category": "serif",
+    "weights": [200, 300, 400, 500, 600, 700, 900],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Noto+Serif+KR",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["heading", "body"],
+    "projectTypes": ["blog", "portfolio", "landing-page"],
+    "description": {
+      "ko": "Google의 한국어 세리프 폰트. 가독성이 뛰어나며 장문의 텍스트에 적합합니다.",
+      "en": "Google's Korean serif font. Excellent readability, suitable for long-form text."
+    },
+    "tags": ["google", "serif", "elegant", "readable"],
+    "pairsWith": ["noto-sans-kr", "pretendard", "inter"]
+  },
+  {
+    "id": "spoqa-han-sans-neo",
+    "name": { "ko": "스포카 한 산스 네오", "en": "Spoqa Han Sans Neo" },
+    "fontFamily": "Spoqa Han Sans Neo",
+    "category": "sans-serif",
+    "weights": [100, 300, 400, 500, 700],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/nicoscorp/spoqa-han-sans/releases/download/4.0.0/SpoqaHanSansNeo.zip",
+      "source": "github",
+      "format": ["woff2", "woff", "ttf"]
+    },
+    "useCases": ["ui", "body"],
+    "projectTypes": ["dashboard", "e-commerce", "landing-page"],
+    "description": {
+      "ko": "UI 특화 산세리프 폰트. 스포카에서 개발했으며, 깔끔한 UI 디자인에 적합합니다.",
+      "en": "UI-specialized sans-serif font developed by Spoqa, suitable for clean UI designs."
+    },
+    "tags": ["ui-optimized", "clean", "modern"],
+    "pairsWith": ["noto-serif-kr", "nanum-myeongjo"]
+  },
+  {
+    "id": "ibm-plex-sans-kr",
+    "name": { "ko": "IBM 플렉스 산스 KR", "en": "IBM Plex Sans KR" },
+    "fontFamily": "IBM Plex Sans KR",
+    "category": "sans-serif",
+    "weights": [100, 200, 300, 400, 500, 600, 700],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/IBM/plex/releases/download/v6.4.2/IBM-Plex-Sans-KR.zip",
+      "source": "github",
+      "format": ["otf", "ttf"]
+    },
+    "useCases": ["body", "ui"],
+    "projectTypes": ["dashboard", "blog", "landing-page"],
+    "description": {
+      "ko": "IBM의 한국어 산세리프 폰트. 전문적이고 신뢰감 있는 느낌을 줍니다.",
+      "en": "IBM's Korean sans-serif font. Conveys professionalism and trustworthiness."
+    },
+    "tags": ["professional", "corporate", "ibm"],
+    "pairsWith": ["noto-serif-kr", "playfair-display"]
+  },
+  {
+    "id": "d2coding",
+    "name": { "ko": "D2코딩", "en": "D2Coding" },
+    "fontFamily": "D2Coding",
+    "category": "monospace",
+    "weights": [400, 700],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/naver/d2codingfont/releases/download/VER1.3.2/D2Coding-Ver1.3.2-20180524.zip",
+      "source": "github",
+      "format": ["ttf", "ttc"]
+    },
+    "useCases": ["code"],
+    "projectTypes": ["dashboard", "blog"],
+    "description": {
+      "ko": "네이버에서 개발한 한국어 지원 코딩 폰트. 한글 주석도 깔끔하게 표시됩니다.",
+      "en": "Korean-supporting coding font by Naver. Korean comments display cleanly."
+    },
+    "tags": ["coding", "naver", "monospace", "korean-code"],
+    "pairsWith": ["pretendard", "noto-sans-kr"]
+  },
+  {
+    "id": "gmarket-sans",
+    "name": { "ko": "지마켓 산스", "en": "Gmarket Sans" },
+    "fontFamily": "GmarketSans",
+    "category": "display",
+    "weights": [300, 500, 700],
+    "languages": ["ko", "en"],
+    "license": { "type": "Freeware", "commercial": true },
+    "download": {
+      "url": "https://cdn.jsdelivr.net/gh/nicoscorp/gmarket-sans/GmarketSansTTF.zip",
+      "source": "cdn",
+      "format": ["ttf"]
+    },
+    "useCases": ["heading", "logo"],
+    "projectTypes": ["e-commerce", "landing-page"],
+    "description": {
+      "ko": "G마켓에서 만든 디스플레이 폰트. 상업적 사용이 가능하며 눈에 띄는 헤딩에 적합합니다.",
+      "en": "Display font by Gmarket. Free for commercial use, suitable for eye-catching headings."
+    },
+    "tags": ["display", "bold", "commercial", "eye-catching"],
+    "pairsWith": ["noto-sans-kr", "pretendard"]
+  },
+  {
+    "id": "nanum-gothic",
+    "name": { "ko": "나눔고딕", "en": "Nanum Gothic" },
+    "fontFamily": "Nanum Gothic",
+    "category": "sans-serif",
+    "weights": [400, 700, 800],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Nanum+Gothic",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["body", "ui"],
+    "projectTypes": ["blog", "landing-page", "e-commerce"],
+    "description": {
+      "ko": "네이버에서 개발한 한국어 고딕 폰트. 오랫동안 사랑받아온 기본 한국어 폰트입니다.",
+      "en": "Korean gothic font by Naver. A long-beloved standard Korean font."
+    },
+    "tags": ["naver", "classic", "standard", "readable"],
+    "pairsWith": ["nanum-myeongjo", "noto-serif-kr"]
+  },
+  {
+    "id": "nanum-myeongjo",
+    "name": { "ko": "나눔명조", "en": "Nanum Myeongjo" },
+    "fontFamily": "Nanum Myeongjo",
+    "category": "serif",
+    "weights": [400, 700, 800],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Nanum+Myeongjo",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["heading", "body"],
+    "projectTypes": ["blog", "portfolio"],
+    "description": {
+      "ko": "네이버에서 개발한 한국어 명조 폰트. 격조 있고 전통적인 느낌을 줍니다.",
+      "en": "Korean Myeongjo font by Naver. Provides an elegant and traditional feel."
+    },
+    "tags": ["naver", "traditional", "elegant", "serif"],
+    "pairsWith": ["nanum-gothic", "pretendard"]
+  },
+  {
+    "id": "kopub-batang",
+    "name": { "ko": "코퍼브 바탕", "en": "KoPub Batang" },
+    "fontFamily": "KoPub Batang",
+    "category": "serif",
+    "weights": [300, 500, 700],
+    "languages": ["ko", "en"],
+    "license": { "type": "KoPub", "commercial": true },
+    "download": {
+      "url": "https://github.com/nicoscorp/kopub-batang/releases/download/v1.0/KoPubBatang.zip",
+      "source": "github",
+      "format": ["otf"]
+    },
+    "useCases": ["body", "heading"],
+    "projectTypes": ["blog", "portfolio", "landing-page"],
+    "description": {
+      "ko": "한국출판인회의에서 개발한 바탕(세리프) 폰트. 본문 가독성이 뛰어납니다.",
+      "en": "Serif font by Korea Publisher Society. Excellent readability for body text."
+    },
+    "tags": ["publishing", "traditional", "readable", "korean"],
+    "pairsWith": ["pretendard", "noto-sans-kr"]
+  },
+  {
+    "id": "wanted-sans",
+    "name": { "ko": "원티드 산스", "en": "Wanted Sans" },
+    "fontFamily": "Wanted Sans",
+    "category": "sans-serif",
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/nicoscorp/wantedsans/releases/download/v1.0.1/WantedSans.zip",
+      "source": "github",
+      "format": ["woff2", "otf"]
+    },
+    "useCases": ["heading", "body", "ui"],
+    "projectTypes": ["landing-page", "dashboard", "portfolio"],
+    "description": {
+      "ko": "원티드랩에서 개발한 모던 UI 산세리프. 세련되고 현대적인 느낌을 줍니다.",
+      "en": "Modern UI sans-serif by WantedLab. Provides a refined and contemporary feel."
+    },
+    "tags": ["modern", "ui-optimized", "variable", "sleek"],
+    "pairsWith": ["noto-serif-kr", "nanum-myeongjo"]
+  },
+  {
+    "id": "suite",
+    "name": { "ko": "수트", "en": "SUITE" },
+    "fontFamily": "SUITE",
+    "category": "sans-serif",
+    "weights": [300, 400, 500, 600, 700, 800, 900],
+    "languages": ["ko", "en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/nicoscorp/SUITE/releases/download/v1.0/SUITE.zip",
+      "source": "github",
+      "format": ["woff2", "otf"]
+    },
+    "useCases": ["heading", "body", "ui"],
+    "projectTypes": ["landing-page", "dashboard", "blog", "portfolio"],
+    "description": {
+      "ko": "산돌에서 제작한 범용 한국어 산세리프. 프리텐다드와 함께 가장 인기 있는 무료 한국어 폰트입니다.",
+      "en": "Versatile Korean sans-serif by Sandoll. One of the most popular free Korean fonts alongside Pretendard."
+    },
+    "tags": ["modern", "versatile", "popular", "variable"],
+    "pairsWith": ["noto-serif-kr", "playfair-display"]
+  },
+  {
+    "id": "inter",
+    "name": { "ko": "인터", "en": "Inter" },
+    "fontFamily": "Inter",
+    "category": "sans-serif",
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "languages": ["en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Inter",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["ui", "body", "heading"],
+    "projectTypes": ["dashboard", "landing-page", "blog", "e-commerce", "portfolio"],
+    "description": {
+      "ko": "가장 인기 있는 UI용 산세리프 영문 폰트. Vercel, GitHub 등에서 사용됩니다.",
+      "en": "The most popular UI sans-serif font. Used by Vercel, GitHub, and many modern products."
+    },
+    "tags": ["variable", "ui-optimized", "popular", "modern", "web-optimized"],
+    "pairsWith": ["noto-serif-kr", "playfair-display", "noto-sans-kr"]
+  },
+  {
+    "id": "roboto",
+    "name": { "ko": "로보토", "en": "Roboto" },
+    "fontFamily": "Roboto",
+    "category": "sans-serif",
+    "weights": [100, 300, 400, 500, 700, 900],
+    "languages": ["en"],
+    "license": { "type": "Apache-2.0", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Roboto",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["body", "ui"],
+    "projectTypes": ["dashboard", "e-commerce", "landing-page"],
+    "description": {
+      "ko": "Android/Material Design 기본 폰트. 범용적이고 깔끔한 산세리프입니다.",
+      "en": "Default font for Android/Material Design. Versatile and clean sans-serif."
+    },
+    "tags": ["google", "material-design", "standard", "clean"],
+    "pairsWith": ["noto-serif-kr", "playfair-display"]
+  },
+  {
+    "id": "poppins",
+    "name": { "ko": "포핀스", "en": "Poppins" },
+    "fontFamily": "Poppins",
+    "category": "sans-serif",
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "languages": ["en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Poppins",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["heading", "body", "ui"],
+    "projectTypes": ["landing-page", "portfolio", "e-commerce"],
+    "description": {
+      "ko": "기하학적 산세리프 폰트. 현대적이고 친근한 느낌을 주며 랜딩 페이지에 인기가 많습니다.",
+      "en": "Geometric sans-serif font. Modern and friendly, popular for landing pages."
+    },
+    "tags": ["geometric", "friendly", "modern", "popular"],
+    "pairsWith": ["noto-sans-kr", "pretendard"]
+  },
+  {
+    "id": "playfair-display",
+    "name": { "ko": "플레이페어 디스플레이", "en": "Playfair Display" },
+    "fontFamily": "Playfair Display",
+    "category": "serif",
+    "weights": [400, 500, 600, 700, 800, 900],
+    "languages": ["en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Playfair+Display",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["heading", "logo"],
+    "projectTypes": ["blog", "portfolio", "landing-page", "e-commerce"],
+    "description": {
+      "ko": "엘레강트한 디스플레이 세리프 폰트. 고급스러운 헤딩에 적합합니다.",
+      "en": "Elegant display serif font. Perfect for luxurious headings."
+    },
+    "tags": ["elegant", "luxury", "display", "classic"],
+    "pairsWith": ["pretendard", "inter", "noto-sans-kr", "poppins"]
+  },
+  {
+    "id": "jetbrains-mono",
+    "name": { "ko": "젯브레인스 모노", "en": "JetBrains Mono" },
+    "fontFamily": "JetBrains Mono",
+    "category": "monospace",
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800],
+    "languages": ["en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/JetBrains/JetBrainsMono/releases/download/v2.304/JetBrainsMono-2.304.zip",
+      "source": "github",
+      "format": ["woff2", "ttf"]
+    },
+    "useCases": ["code"],
+    "projectTypes": ["dashboard", "blog", "portfolio"],
+    "description": {
+      "ko": "JetBrains에서 개발한 최고 인기 코딩 폰트. 리가처 지원으로 코드 가독성을 높입니다.",
+      "en": "The most popular coding font by JetBrains. Ligature support improves code readability."
+    },
+    "tags": ["coding", "ligatures", "popular", "jetbrains"],
+    "pairsWith": ["inter", "pretendard"]
+  },
+  {
+    "id": "fira-code",
+    "name": { "ko": "피라 코드", "en": "Fira Code" },
+    "fontFamily": "Fira Code",
+    "category": "monospace",
+    "weights": [300, 400, 500, 600, 700],
+    "languages": ["en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/tonsky/FiraCode/releases/download/6.2/Fira_Code_v6.2.zip",
+      "source": "github",
+      "format": ["woff2", "woff", "ttf"]
+    },
+    "useCases": ["code"],
+    "projectTypes": ["dashboard", "blog"],
+    "description": {
+      "ko": "리가처 지원 코딩 폰트. 프로그래밍 기호를 아름답게 합쳐서 표시합니다.",
+      "en": "Coding font with ligature support. Beautifully combines programming symbols."
+    },
+    "tags": ["coding", "ligatures", "open-source"],
+    "pairsWith": ["inter", "pretendard", "roboto"]
+  },
+  {
+    "id": "source-code-pro",
+    "name": { "ko": "소스 코드 프로", "en": "Source Code Pro" },
+    "fontFamily": "Source Code Pro",
+    "category": "monospace",
+    "weights": [200, 300, 400, 500, 600, 700, 900],
+    "languages": ["en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://github.com/adobe-fonts/source-code-pro/releases/download/2.042R-u%2F1.062R-i%2F1.026R-vf/OTF-source-code-pro-2.042R-u_1.062R-i.zip",
+      "source": "github",
+      "format": ["otf"]
+    },
+    "useCases": ["code"],
+    "projectTypes": ["dashboard", "blog"],
+    "description": {
+      "ko": "Adobe에서 개발한 코딩 폰트. 안정적이고 가독성이 좋은 모노스페이스 폰트입니다.",
+      "en": "Coding font by Adobe. A stable and readable monospace font."
+    },
+    "tags": ["coding", "adobe", "stable", "readable"],
+    "pairsWith": ["inter", "roboto"]
+  },
+  {
+    "id": "montserrat",
+    "name": { "ko": "몬세라트", "en": "Montserrat" },
+    "fontFamily": "Montserrat",
+    "category": "sans-serif",
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "languages": ["en"],
+    "license": { "type": "OFL-1.1", "commercial": true },
+    "download": {
+      "url": "https://fonts.google.com/download?family=Montserrat",
+      "source": "google-fonts",
+      "format": ["ttf"]
+    },
+    "useCases": ["heading", "logo", "ui"],
+    "projectTypes": ["landing-page", "portfolio", "e-commerce"],
+    "description": {
+      "ko": "기하학적 디스플레이 산세리프. 강렬한 헤딩과 로고에 적합합니다.",
+      "en": "Geometric display sans-serif. Suitable for impactful headings and logos."
+    },
+    "tags": ["geometric", "display", "bold", "modern"],
+    "pairsWith": ["noto-sans-kr", "noto-serif-kr"]
+  }
+]
